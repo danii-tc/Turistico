@@ -1,6 +1,5 @@
 <html>
-    <link rel="stylesheet" href="estilos.css">
-    <head></head>
+    <head><link rel="stylesheet" href="estilos.css"></head>
     <body>
         <form action="resultados.php" method="POST">
             <h2>Destino Turístico</h2>

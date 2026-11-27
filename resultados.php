@@ -1,4 +1,12 @@
-<?php
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <?php
     $nom=strval($_POST['nom']);
     $g=strval($_POST['gmail']);
 
@@ -41,4 +49,6 @@
 
     $t=$t_des+$t_at+$t_sa;
     echo "<br><b>Total general de elementos seleccionados: " . $t . "</b>";  
-?>
+    ?>
+</body>
+</html>
