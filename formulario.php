@@ -1,4 +1,5 @@
 <html>
+    <link rel="stylesheet" href="estilos.css">
     <head></head>
     <body>
         <form action="resultados.php" method="POST">
@@ -72,11 +73,11 @@
             <h2>Datos del cliente</h2>
             <label for="nom">Nombre completo</label>
             <br>
-            <input type="text" value="" id="nom" name="nom">
+            <input type="text" value="" id="nom" name="nom" required>
             <br><br>
             <label for="gmail">Correo electrónico</label>
             <br>
-            <input type="email" value="" id="gmail" name="gmail">
+            <input type="email" value="" id="gmail" name="gmail" required>
              
             <button type="submit">Generar Paquete</button>
         </form>
