@@ -4,13 +4,13 @@
         <form action="resultados.php" method="POST">
             <h2>Destino Turístico</h2>
             <select id="des" name="des[]" multiple>
-            <option value="can">Cancún</option>
-            <option value="p.var">Puerto Vallarta</option>
-            <option value="aca">Acapulco</option>
-            <option value="l.cab">Los Cabos</option>
-            <option value="maz">Mazatlán</option>
-            <option value="hua">Huatulco</option>
-            <option value="p.esc">Puerto Escondido</option>
+            <option value="Cancún">Cancún</option>
+            <option value="Puerto Vallarta">Puerto Vallarta</option>
+            <option value="Acapulco">Acapulco</option>
+            <option value="Los Cabos">Los Cabos</option>
+            <option value="Mazatlán">Mazatlán</option>
+            <option value="Huatulco">Huatulco</option>
+            <option value="Puerto Escondido">Puerto Escondido</option>
             </select><br><br>
 
             <h2>Actividades turísticas</h2>        
@@ -78,7 +78,7 @@
             <br>
             <input type="email" value="" id="gmail" name="gmail">
              
-            <button type="submit">Enviar</button>
+            <button type="submit">Generar Paquete</button>
         </form>
     </body>
 </html>
